@@ -36,5 +36,5 @@ BY INSTALLING, USING, REGISTERING TO OR OTHERWISE ACCESSING THE SERVICES, YOU AG
 
 Our game download address：https://play.google.com/store/apps/details?id=com.star.crlmxxl
 
-Contact Us
+Contact me
 mail: cailong1104@gmail.com
